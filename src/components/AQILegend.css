@@ -1,0 +1,98 @@
+.aqi-panel {
+  position: absolute;
+  bottom: 160px;
+  right: 20px;
+  width: 220px;
+  background: rgba(10, 10, 20, 0.88);
+  border: 1px solid rgba(100, 120, 180, 0.3);
+  border-radius: 12px;
+  padding: 14px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  z-index: 100;
+}
+
+.aqi-panel-header {
+  margin-bottom: 10px;
+}
+
+.aqi-panel-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #c8d0e8;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.aqi-legend-items {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+
+.aqi-legend-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.aqi-swatch {
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+}
+
+.aqi-legend-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.aqi-legend-label {
+  font-size: 11px;
+  color: #c8d0e8;
+  line-height: 1.2;
+}
+
+.aqi-legend-range {
+  font-size: 10px;
+  color: rgba(200, 208, 232, 0.5);
+}
+
+.aqi-stats {
+  border-top: 1px solid rgba(100, 120, 180, 0.2);
+  padding-top: 10px;
+  margin-bottom: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.aqi-stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.aqi-stat-label {
+  font-size: 11px;
+  color: rgba(200, 208, 232, 0.6);
+}
+
+.aqi-stat-value {
+  font-size: 12px;
+  font-weight: 700;
+  color: #c8d0e8;
+}
+
+.aqi-hazardous {
+  color: #ff4455;
+}
+
+.aqi-footnote {
+  font-size: 9px;
+  color: rgba(200, 208, 232, 0.35);
+  line-height: 1.4;
+}

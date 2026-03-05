@@ -1,0 +1,182 @@
+[
+  {
+    "timestamp": "2023-06-07T00:00:00",
+    "label": "Jun 07, 00:00 UTC",
+    "file": "data/2023-06-07T00.json"
+  },
+  {
+    "timestamp": "2023-06-07T04:00:00",
+    "label": "Jun 07, 04:00 UTC",
+    "file": "data/2023-06-07T04.json"
+  },
+  {
+    "timestamp": "2023-06-07T08:00:00",
+    "label": "Jun 07, 08:00 UTC",
+    "file": "data/2023-06-07T08.json"
+  },
+  {
+    "timestamp": "2023-06-07T12:00:00",
+    "label": "Jun 07, 12:00 UTC",
+    "file": "data/2023-06-07T12.json"
+  },
+  {
+    "timestamp": "2023-06-07T16:00:00",
+    "label": "Jun 07, 16:00 UTC",
+    "file": "data/2023-06-07T16.json"
+  },
+  {
+    "timestamp": "2023-06-07T20:00:00",
+    "label": "Jun 07, 20:00 UTC",
+    "file": "data/2023-06-07T20.json"
+  },
+  {
+    "timestamp": "2023-06-08T00:00:00",
+    "label": "Jun 08, 00:00 UTC",
+    "file": "data/2023-06-08T00.json"
+  },
+  {
+    "timestamp": "2023-06-08T04:00:00",
+    "label": "Jun 08, 04:00 UTC",
+    "file": "data/2023-06-08T04.json"
+  },
+  {
+    "timestamp": "2023-06-08T08:00:00",
+    "label": "Jun 08, 08:00 UTC",
+    "file": "data/2023-06-08T08.json"
+  },
+  {
+    "timestamp": "2023-06-08T12:00:00",
+    "label": "Jun 08, 12:00 UTC",
+    "file": "data/2023-06-08T12.json"
+  },
+  {
+    "timestamp": "2023-06-08T16:00:00",
+    "label": "Jun 08, 16:00 UTC",
+    "file": "data/2023-06-08T16.json"
+  },
+  {
+    "timestamp": "2023-06-08T20:00:00",
+    "label": "Jun 08, 20:00 UTC",
+    "file": "data/2023-06-08T20.json"
+  },
+  {
+    "timestamp": "2023-06-09T00:00:00",
+    "label": "Jun 09, 00:00 UTC",
+    "file": "data/2023-06-09T00.json"
+  },
+  {
+    "timestamp": "2023-06-09T04:00:00",
+    "label": "Jun 09, 04:00 UTC",
+    "file": "data/2023-06-09T04.json"
+  },
+  {
+    "timestamp": "2023-06-09T08:00:00",
+    "label": "Jun 09, 08:00 UTC",
+    "file": "data/2023-06-09T08.json"
+  },
+  {
+    "timestamp": "2023-06-09T12:00:00",
+    "label": "Jun 09, 12:00 UTC",
+    "file": "data/2023-06-09T12.json"
+  },
+  {
+    "timestamp": "2023-06-09T16:00:00",
+    "label": "Jun 09, 16:00 UTC",
+    "file": "data/2023-06-09T16.json"
+  },
+  {
+    "timestamp": "2023-06-09T20:00:00",
+    "label": "Jun 09, 20:00 UTC",
+    "file": "data/2023-06-09T20.json"
+  },
+  {
+    "timestamp": "2023-06-10T00:00:00",
+    "label": "Jun 10, 00:00 UTC",
+    "file": "data/2023-06-10T00.json"
+  },
+  {
+    "timestamp": "2023-06-10T04:00:00",
+    "label": "Jun 10, 04:00 UTC",
+    "file": "data/2023-06-10T04.json"
+  },
+  {
+    "timestamp": "2023-06-10T08:00:00",
+    "label": "Jun 10, 08:00 UTC",
+    "file": "data/2023-06-10T08.json"
+  },
+  {
+    "timestamp": "2023-06-10T12:00:00",
+    "label": "Jun 10, 12:00 UTC",
+    "file": "data/2023-06-10T12.json"
+  },
+  {
+    "timestamp": "2023-06-10T16:00:00",
+    "label": "Jun 10, 16:00 UTC",
+    "file": "data/2023-06-10T16.json"
+  },
+  {
+    "timestamp": "2023-06-10T20:00:00",
+    "label": "Jun 10, 20:00 UTC",
+    "file": "data/2023-06-10T20.json"
+  },
+  {
+    "timestamp": "2023-06-11T00:00:00",
+    "label": "Jun 11, 00:00 UTC",
+    "file": "data/2023-06-11T00.json"
+  },
+  {
+    "timestamp": "2023-06-11T04:00:00",
+    "label": "Jun 11, 04:00 UTC",
+    "file": "data/2023-06-11T04.json"
+  },
+  {
+    "timestamp": "2023-06-11T08:00:00",
+    "label": "Jun 11, 08:00 UTC",
+    "file": "data/2023-06-11T08.json"
+  },
+  {
+    "timestamp": "2023-06-11T12:00:00",
+    "label": "Jun 11, 12:00 UTC",
+    "file": "data/2023-06-11T12.json"
+  },
+  {
+    "timestamp": "2023-06-11T16:00:00",
+    "label": "Jun 11, 16:00 UTC",
+    "file": "data/2023-06-11T16.json"
+  },
+  {
+    "timestamp": "2023-06-11T20:00:00",
+    "label": "Jun 11, 20:00 UTC",
+    "file": "data/2023-06-11T20.json"
+  },
+  {
+    "timestamp": "2023-06-12T00:00:00",
+    "label": "Jun 12, 00:00 UTC",
+    "file": "data/2023-06-12T00.json"
+  },
+  {
+    "timestamp": "2023-06-12T04:00:00",
+    "label": "Jun 12, 04:00 UTC",
+    "file": "data/2023-06-12T04.json"
+  },
+  {
+    "timestamp": "2023-06-12T08:00:00",
+    "label": "Jun 12, 08:00 UTC",
+    "file": "data/2023-06-12T08.json"
+  },
+  {
+    "timestamp": "2023-06-12T12:00:00",
+    "label": "Jun 12, 12:00 UTC",
+    "file": "data/2023-06-12T12.json"
+  },
+  {
+    "timestamp": "2023-06-12T16:00:00",
+    "label": "Jun 12, 16:00 UTC",
+    "file": "data/2023-06-12T16.json"
+  },
+  {
+    "timestamp": "2023-06-12T20:00:00",
+    "label": "Jun 12, 20:00 UTC",
+    "file": "data/2023-06-12T20.json"
+  }
+]
